@@ -1,193 +1,35 @@
-import './globals.css'
-import { Inter } from 'next/font/google'
-import Script from 'next/script'
-import Navigation from './components/Navigation'
+import { Newsreader, Inter, IBM_Plex_Mono } from 'next/font/google';
+import Script from 'next/script';
+import SiteNav from '@/components/SiteNav';
+import SiteFooter from '@/components/SiteFooter';
+import './globals.css';
 
-const inter = Inter({ subsets: ['latin'] })
+const serif = Newsreader({ subsets: ['latin'], weight: ['400', '500'], style: ['normal', 'italic'], variable: '--font-serif' });
+const sans = Inter({ subsets: ['latin'], variable: '--font-sans' });
+const mono = IBM_Plex_Mono({ subsets: ['latin'], weight: ['400', '500'], variable: '--font-mono' });
 
 export const metadata = {
   metadataBase: new URL('https://www.jessferraro.com'),
-  title: 'Jess Ferraro - Data Analyst Portfolio',
-  description: 'Data Analyst specialising in workforce analytics, compliance analysis, and economic impact analysis. Currently Asset Data and Reporting Analyst at TAFE NSW. Central Coast, NSW.',
-  keywords: 'Jess Ferraro, data analyst, workforce analytics, compliance analytics, TAFE NSW, Central Coast NSW, employment data, data visualisation, R, Python',
-  authors: [{ name: 'Jess Ferraro' }],
-  creator: 'Jess Ferraro',
-  openGraph: {
-    title: 'Jess Ferraro - Data Analyst Portfolio',
-    description: 'Data Analyst specialising in workforce analytics, compliance analysis, and economic impact analysis. View my wage compliance and arts employment recovery projects.',
-    url: 'https://www.jessferraro.com',
-    siteName: 'Jess Ferraro Data Portfolio',
-    locale: 'en_AU',
-    type: 'website',
-    images: [
-      {
-        url: '/images/og-image.jpg',
-        width: 1200,
-        height: 630,
-        alt: 'Jess Ferraro - Data Analyst Portfolio'
-      }
-    ]
-  },
-  twitter: {
-    card: 'summary_large_image',
-    title: 'Jess Ferraro - Data Analyst Portfolio',
-    description: 'Data Analyst specialising in workforce analytics, compliance analysis, and economic impact analysis.',
-    images: ['/images/og-image.jpg']
-  },
-  robots: {
-    index: true,
-    follow: true,
-    googleBot: {
-      index: true,
-      follow: true,
-      'max-video-preview': -1,
-      'max-image-preview': 'large',
-      'max-snippet': -1,
-    },
-  },
-  verification: {
-    google: 'hz0bkbbbsOvg00_sgcBWJBbiNnT7VzotgFRNiOzfk40'
-  }
-}
+  title: { default: 'Jess Ferraro · Stories hiding in the spreadsheet', template: '%s · Jess Ferraro' },
+  description: 'Interactive data stories from Australian and Broadway data: touring musicals, what keeps a show running, and who is in charge at Australia’s biggest employers.',
+  openGraph: { type: 'website', locale: 'en_AU', url: 'https://www.jessferraro.com', siteName: 'Jess Ferraro', images: ['/images/og-image.jpg'] },
+};
+
+const GA_ID = 'G-8X1F4FM1HW';
 
 export default function RootLayout({ children }) {
   return (
-    <html lang="en-AU">
-      <head>
-        {/* Google Analytics 4 */}
-        <Script
-          src="https://www.googletagmanager.com/gtag/js?id=G-8X1F4FM1HW"
-          strategy="afterInteractive"
-        />
-        <Script id="google-analytics" strategy="afterInteractive">
-          {`
-            window.dataLayer = window.dataLayer || [];
-            function gtag(){dataLayer.push(arguments);}
-            gtag('js', new Date());
-            gtag('config', 'G-8X1F4FM1HW', {
-              page_title: document.title,
-              page_location: window.location.href,
-            });
-          `}
-        </Script>
-
-        {/* External Link Click Tracking */}
-        <Script id="external-link-tracking" strategy="afterInteractive">
-          {`
-            document.addEventListener('click', function(e) {
-              const link = e.target.closest('a');
-              if (link && link.href) {
-                const isExternal = link.hostname !== window.location.hostname;
-                const isDownload = link.download || link.href.includes('.pdf') || link.href.includes('.csv');
-
-                if (isExternal) {
-                  gtag('event', 'click', {
-                    event_category: 'External Link',
-                    event_label: link.href,
-                    value: 1
-                  });
-                }
-
-                if (isDownload) {
-                  gtag('event', 'file_download', {
-                    event_category: 'Download',
-                    event_label: link.href,
-                    value: 1
-                  });
-                }
-              }
-            });
-
-            if (window.location.pathname.includes('/projects/')) {
-              gtag('event', 'page_view', {
-                event_category: 'Project Page',
-                event_label: window.location.pathname,
-                value: 1
-              });
-            }
-          `}
-        </Script>
-
-        {/* Structured Data for SEO */}
-        <Script id="structured-data" type="application/ld+json">
-          {`
-            {
-              "@context": "https://schema.org",
-              "@type": "Person",
-              "name": "Jess Ferraro",
-              "jobTitle": "Data Analyst",
-              "worksFor": {
-                "@type": "Organization",
-                "name": "TAFE NSW"
-              },
-              "url": "https://www.jessferraro.com",
-              "sameAs": [
-                "https://linkedin.com/in/jessferraro",
-                "https://github.com/jess-ferraro-data"
-              ],
-              "knowsAbout": [
-                "Data Analysis",
-                "Workforce Analytics",
-                "Compliance Analytics",
-                "Python",
-                "R",
-                "Data Visualisation",
-                "Employment Statistics",
-                "Statistical Detection Methods"
-              ],
-              "address": {
-                "@type": "PostalAddress",
-                "addressRegion": "NSW",
-                "addressCountry": "AU"
-              }
-            }
-          `}
-        </Script>
-      </head>
-      <body className={inter.className}>
-        <Navigation />
-        {children}
-
-        {/* Event tracking script */}
-        <Script id="custom-analytics" strategy="afterInteractive">
-          {`
-            function trackEvent(eventName, parameters = {}) {
-              gtag('event', eventName, {
-                custom_parameter: parameters,
-                page_title: document.title,
-                page_location: window.location.href
-              });
-            }
-
-            function trackProjectView(projectName) {
-              gtag('event', 'project_view', {
-                project_name: projectName,
-                engagement_time_msec: Date.now()
-              });
-            }
-
-            function trackDownload(fileName, fileType) {
-              gtag('event', 'file_download', {
-                file_name: fileName,
-                file_type: fileType
-              });
-            }
-
-            document.addEventListener('click', function(e) {
-              if (e.target.tagName === 'A' && e.target.href) {
-                const url = new URL(e.target.href);
-                if (url.hostname !== window.location.hostname) {
-                  gtag('event', 'click', {
-                    event_category: 'external_link',
-                    event_label: url.hostname,
-                    transport_type: 'beacon'
-                  });
-                }
-              }
-            });
-          `}
-        </Script>
+    <html lang="en-AU" className={`${serif.variable} ${sans.variable} ${mono.variable}`}>
+      <body>
+        <a className="skip" href="#main">Skip to content</a>
+        <div className="wrap">
+          <SiteNav />
+          <main id="main">{children}</main>
+          <SiteFooter />
+        </div>
+        <Script src={`https://www.googletagmanager.com/gtag/js?id=${GA_ID}`} strategy="afterInteractive" />
+        <Script id="ga" strategy="afterInteractive">{`window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments)}gtag('js',new Date());gtag('config','${GA_ID}',{anonymize_ip:true});`}</Script>
       </body>
     </html>
-  )
+  );
 }
