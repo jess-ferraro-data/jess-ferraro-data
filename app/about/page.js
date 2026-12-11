@@ -9,7 +9,7 @@ export default function About() {
         <p>I came to data the long way round. Over 16 years at Apple I went from the retail floor to technical support, training and scheduling, and eventually to assisting the head of Apple Retail in Australia, preparing data stories for directors. That’s where I learned that numbers only matter once someone understands them.</p>
         <p>I like knowing <em>why</em> a number is what it is, which is why I enjoy the cleaning and checking that most people skip. The stories on this site are where I get to follow that curiosity with public data.</p>
         <p>Outside work I sing and play cello, and I’m usually involved in at least one production, which explains the musicals.</p>
-        <p>I studied a BA in Media and Communications (with a minor in Music) and an MSc in Digital Media, and live on the Central Coast of NSW.</p>
+        <p>I studied a BA in Media and Communications (with a minor in Music) and an MSc in Digital Media.</p>
       </div>
       <div style={{ display: 'grid', gridTemplateColumns: 'repeat(2, minmax(0, 1fr))', gap: 1, background: 'var(--line)', border: '1px solid var(--line)', borderRadius: 16, overflow: 'hidden', marginTop: 8 }}>
         {[
