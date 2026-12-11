@@ -2,7 +2,7 @@
 
 Input:  data-src/community-musicals.txt  (musicals in Stage Whispers' Community Theatre Seasons, 2017-2026)
         public/data/broadway-shows.json   (for each title's longest Broadway run, if any)
-Output: public/data/community.json
+Output: drafts/what-should-we-put-on-next/community.json
 """
 import json, re, unicodedata
 
@@ -53,5 +53,5 @@ for r in rows:
     for y, g, n in r['s']:
         by_region[g] += n
 print(dict(zip([c for c, _ in REGIONS], by_region)))
-json.dump(dict(y0=Y0, y1=2026, regions=[n for _, n in REGIONS], shows=rows), open('public/data/community.json', 'w', encoding='utf-8'),
+json.dump(dict(y0=Y0, y1=2026, regions=[n for _, n in REGIONS], shows=rows), open('drafts/what-should-we-put-on-next/community.json', 'w', encoding='utf-8'),
           ensure_ascii=False, separators=(',', ':'))
