@@ -1,58 +1,40 @@
-# 📊 Jess Ferraro | Data Analyst | Workforce & Compliance Analytics
+# jessferraro.com
 
-I'm a Data Analyst based on the Central Coast of NSW, currently working as an Asset Data and Reporting Analyst. I'm passionate about transforming complex data into clear, evidence-based insights — particularly in workforce analytics, employment data, and compliance analysis.
+Interactive data stories by Jess Ferraro. Next.js (static export), D3 for charts, hosted on Cloudflare Pages.
 
-🌐 **Portfolio:** [jessferraro.com](https://www.jessferraro.com)
+## Run it
 
----
+```sh
+npm install
+npm run dev      # http://localhost:3000
+npm run build    # static site in out/
+```
 
-## 🛠️ Technical Skills
+## Where things live
 
-**Languages:** Python, R, SQL  
-**R stack:** tidyverse, ggplot2, lubridate  
-**Python stack:** Pandas, NumPy, Plotly  
-**Visualisation:** ggplot2, Plotly, Tableau Public  
-**Professional tools:** Power BI, Excel, Databricks  
-**Other:** ABS API integration, Next.js, Git, AI-assisted analysis workflows
+- `app/` pages: home, `stories/`, `writing/data-quality/`, `about/`
+- `app/stories/<story>/` each story's page and its chart components
+- `components/`, `lib/` shared pieces (nav, footer, "Behind the data", data hooks)
+- `public/data/` the cleaned data the charts load
+- `scripts/` how that data was made
 
----
+## Data
 
-## 📈 Portfolio Projects
+| Story | Source | Licence |
+|---|---|---|
+| Who gets the tour? | [AusStage](https://www.ausstage.edu.au/) event search, professional events tagged "Musical", 1950–2026 | CC BY-NC-SA 4.0 |
+| What keeps a show running? | Broadway weekly grosses via [TidyTuesday 2020-04-28](https://github.com/rfordatascience/tidytuesday/tree/main/data/2020/2020-04-28) to Mar 2020, then [Playbill](https://playbill.com/grosses) to Dec 2026 (figures from The Broadway League); US CPI-U from BLS via [datasets/cpi-us](https://github.com/datasets/cpi-us) | as published; CPI public domain |
+| Mind the gap | [WGEA 2025 public data file](https://data.gov.au/data/dataset/wgea-dataset), data.gov.au | CC BY 3.0 AU |
 
-### ⚖️ Wage Compliance Analysis — Coastal Convenience Pty Ltd
-*R | tidyverse | ggplot2 | Statistical Detection*
+Rebuild the processed files:
 
-A four-script R pipeline simulating a payroll compliance review across a fictional three-store Central Coast retail chain, assessed against the General Retail Industry Award 2020 [MA000004]. Identifies $33,753 in underpayments across 20 employees using segment-level entitlement reconstruction and statistical detection via coefficient of variation analysis.
+```sh
+scripts/data/fetch-broadway.sh
+python3 scripts/data/broadway.py  # needs data-src/raw/{grosses,pre-1985-starts,cpiai}.csv + data-src/playbill.txt
+python3 scripts/data/community.py # parked story, see drafts/README.md
+python3 scripts/data/tours.py     # from data-src/tours.txt
+python3 scripts/data/wgea.py      # from data-src/wgea.txt
+node scripts/build-map.mjs        # Australia outline (Natural Earth, public domain)
+```
 
-- Synthetic dataset of 50 employees, 5,632 shifts, 6,187 payable segments
-- Two violation types modelled as realistic payroll misconfiguration
-- Coefficient of variation test independently identifies all non-compliant employees from payroll records alone
-- Four-script pipeline: dataset builder → data preparation → compliance analysis → visualisation
-
-🔗 [View full analysis](https://www.jessferraro.com/projects/wage-compliance) | 📁 Repository coming soon
-
----
-
-### 🎭 Australian Arts Employment Recovery Analysis
-*Python | Pandas | Plotly | ABS API*
-
-Comprehensive three-phase analysis tracking Australia's Arts and Recreation sector through COVID-19 disruption and recovery. Uses 440,000+ data points from the ABS Labour Account to reveal how the hardest-hit industry became the second-fastest to recover.
-
-- -15.5% peak employment decline during COVID (worst of all service industries)
-- 86% recovery rate achieved — #2 industry ranking
-- Interactive visualisations with real-time ABS API data integration
-
-🔗 [View full analysis](https://www.jessferraro.com/projects/arts-employment)
-
----
-
-## 🔍 Current Focus
-
-Building portfolio projects at the intersection of workforce data and social equity — exploring employment compliance, regional skills gaps, and evidence-based policy insights using Australian government data sources.
-
----
-
-## 📫 Connect
-
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-jessferraro-0077b5?style=flat&logo=linkedin)](https://www.linkedin.com/in/jessferraro/)
-[![Portfolio](https://img.shields.io/badge/Portfolio-jessferraro.com-0f766e?style=flat)](https://www.jessferraro.com)
+`data-src/tours.txt`, `data-src/wgea.txt`, `data-src/playbill.txt` and `data-src/community-musicals.txt` are the cleaned extracts. Playbill pages were read one week at a time in a browser with `scripts/data/playbill-collect.js` and summarised to monthly figures per production. Stage Whispers' season pages were read once per year; show titles are the italic text under each company, matched against a list of musicals (junior editions and New Zealand companies left out). AusStage records were collected through the site's own search in a browser, a year at a time, and cleaned with the rules in `scripts/ausstage-clean.js`. The WGEA extract aggregates the 2025 workforce composition file to three levels per employer (published for employers with 5,000+ staff) and per industry.

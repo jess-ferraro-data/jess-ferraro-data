@@ -1,0 +1,387 @@
+Shout! The Legend of the Wild One|1|200012|M0 S2 A6 B8 C22|4
+Buddy: The Buddy Holly Story|0|199101|S0 M8 P15 A17 B18|0
+Buddy: The Buddy Holly Story|0|200006|S0 M5 C7|0
+Nunsense|0|198701|S0 C5 B9 M41 P43|35
+H.M.S. Pinafore|0|198605|S0 M8 C11 A11 B19|1
+H.M.S. Pinafore|0|199701|M0 C1 S1 B6|2
+The Sentimental Bloke|1|196111|M0 A4 B5 S7|0
+The Sentimental Bloke|1|198612|P0 D5 B14 S15|0
+Nine|0|198707|M0 A6 B7 S8|0
+The Rocky Horror Show|0|197404|S0 M18 A40 B49|0
+The Rocky Horror Show|0|198109|S0 M4 C9 P9 A10 B10 H11|15
+The Rocky Horror Show|0|199211|A0 S1|0
+The Rocky Horror Show|0|200802|S0 M7|0
+The Rocky Horror Show|0|201401|B0 P1 A2 M3|0
+The Rocky Horror Show|0|202110|H0 M19|0
+Cats|0|198507|S0 M27 A43 P46|0
+Cats|0|199308|M0 B11 S16 A28|1
+Cats|0|202506|S0 A3 P5 M6 B8|0
+Sweeney Todd|0|200109|S0 M7 B25|0
+Sweeney Todd|0|201907|P0 A15|0
+Baby|0|198602|B0 S21|0
+Darlinghurst Nights|1|198801|S0 C1|0
+Starlight Express|0|198801|S0 M2 B2 A3 P4|0
+My Fair Lady|0|195901|M0 S16 A21 B33 P44|0
+My Fair Lady|0|198005|S0 C3 H4 B6|1
+My Fair Lady|0|198801|M0 S4 A7|0
+My Fair Lady|0|199201|C0 M22|0
+My Fair Lady|0|200805|M0 S1 C3|0
+My Fair Lady|0|201608|S0 B7 M9|0
+My Fair Lady|0|202609|S0 M2|0
+Annie|0|197810|M0 S7 A15 B28|3
+Annie|0|200011|S0 M3 B6|0
+Annie|0|202503|S0 M4 B9|0
+I Do!  I Do!|0|196902|S0 M4|0
+Only Heaven Knows|1|198805|S0 M9|0
+Pearls Before Swine|1|198607|M0 S23|0
+Seven Little Australians|1|198806|M0 H0 A5 S15 B32|0
+The Pathfinder|1|198808|B0 C0|2
+Beach Blanket Tempest|1|198409|A0 C0 S1|0
+Beach Blanket Tempest|1|198808|B0 S27 P36|0
+The Sound of Music|0|196110|M0 S11 B17 P18 A20|1
+The Sound of Music|0|198305|M0 S4|0
+The Sound of Music|0|199911|S0 M4 B8 P11 A14|0
+The Sound of Music|0|201605|M0 A3|0
+The Flight of Les Darcy|1|200103|S0 H1|0
+To Dance on the Moon|0|200103|S0 C1 A1|6
+Always...Patsy Cline|0|200107|C0 B3|0
+Blood Brothers|0|199407|M0 S2|0
+Blood Brothers|0|201502|S0 M5|0
+Living in the Seventies|1|198812|S0 M5|0
+Man of La Mancha|0|196709|M0 S5 A10 P49 B51|0
+Man of La Mancha|0|197604|M0 S3|1
+Man of La Mancha|0|200204|M0 S3|0
+Big River: The Adventures of Huckleberry Finn|0|198901|S0 B3 M4 A12|0
+Dinkum Assorted|1|198807|M0 B7|0
+Anything Goes|0|198903|S0 M3 B4 A15|0
+Anything Goes|0|201505|M0 B2 S4|0
+42nd Street|0|199206|P0 B2 A7 M10|0
+Evita|0|198004|A0 P2 M4 S10|0
+Evita|0|201809|S0 M3|0
+Les Miserables|0|198711|S0 M25 A38 B40|0
+Les Miserables|0|199711|S0 M7 P16 B19 D40|0
+Les Miserables|0|201407|M0 P5 S8 B16|0
+Les Miserables|0|202504|S0 M1 B1|0
+Bran Nue Dae|1|199002|P0 D7 A8 C8 B10 S11 M41|1
+Bran Nue Dae|1|202001|S0 P1|0
+Chess|0|202104|M0 A1 P2 B2|0
+The Venetian Twins|1|197910|S0 A22 C22 M23 B30|1
+The Venetian Twins|1|199002|B0 S8 M10|0
+The Venetian Twins|1|199612|A0 M1|0
+Cinderella|1|198605|C0 S24|0
+Cinderella|1|200012|B0 C7|0
+Cinderella|1|202205|M0 B3 S5|0
+How to Succeed in Business without Really Trying|0|196308|M0 S10 P11 A16|0
+How to Succeed in Business without Really Trying|0|199301|S0 P5|0
+Joseph and the Amazing Technicolor Dreamcoat|0|198312|M0 S3 C23|0
+Joseph and the Amazing Technicolor Dreamcoat|0|199212|M0 B3 S5|0
+Joseph and the Amazing Technicolor Dreamcoat|0|202211|M0 S3|0
+The Legend of King O'Malley|1|197008|S0 H1 P2 A3 B3 M4 C14|3
+Godspell|0|197111|M0 S5 H19 C24 B30|2
+Oklahoma!|0|195011|B0 S2|0
+Oklahoma!|0|198204|A0 S2 M7|0
+Guys and Dolls|0|197207|P0 M24|0
+Guys and Dolls|0|198604|M0 S1 A13|0
+Guys and Dolls|0|200008|M0 A22 S37 D56|0
+Guys and Dolls|0|200803|M0 S12|0
+Hello, Dolly!|0|196503|S0 M5|0
+Hello, Dolly!|0|199412|M0 B3 S4 A6 P8|0
+Annie Get Your Gun|0|195003|B0 A2 M3 S4|1
+Annie Get Your Gun|0|197706|S0 A2|0
+Cole|0|197606|S0 P18|0
+Flash Jim Vaux|1|197104|S0 B7 P28 M32|0
+Singin' in the Rain|0|200105|S0 M4 B8 A10|0
+The Man Whose Mother was a Pirate|0|200107|S0 A1|0
+Doom Riders|0|200105|A0 S6|0
+Sweet Charity|0|196701|S0 M4|0
+Sweet Charity|0|199701|M0 S6|0
+Sweet Charity|0|201501|S0 C1 M1|1
+A Little Night Music|0|197311|S0 M7|0
+A Little Night Music|0|199702|M0 S19|0
+A Little Night Music|0|200905|M0 S13|0
+A Little Night Music|0|201803|B0 M15|0
+The Wizard of Oz|0|199112|B0 A1|0
+The Wizard of Oz|0|200508|S0 A21|0
+The Wizard of Oz|0|201711|B0 S1 A5 M6|0
+Candide|0|198204|S0 M3|0
+Candide|0|202402|M0 A3|0
+Irma La Douce|0|197501|C0 S1|0
+The Roar of the Greasepaint - The Smell of the Crowd|0|197511|S0 B2|0
+Tarantara! Tarantara!|0|197611|S0 M6 H7 B8|0
+Carousel|0|196406|M0 S4 B6|0
+Kiss Me, Kate|0|195202|M0 S6 B11|0
+Kiss Me, Kate|0|198011|S0 A18|0
+Kiss Me, Kate|0|200408|A0 M11 C31|2
+The Hills Family Show|1|197510|M0 A16 S17|1
+Safety in Numbers|1|198205|S0 P10|1
+The Ballad of Billy Lane|1|197906|M0 S12 A38|0
+Bye Bye Birdie|0|196103|M0 A4 P5 B6 S7|0
+The King and I|0|196212|M0 S7 P11 B12|0
+The King and I|0|199106|A0 B1 P2 S4 M7|0
+The King and I|0|201404|B0 M2 S5|0
+Oliver!|0|196109|M0 S5|0
+Oliver!|0|196607|M0 S1 C5 B8|0
+Oliver!|0|198401|A0 M1|0
+Oliver!|0|200107|B0 S10 M15|0
+The Desert Song|0|196202|M0 S2|0
+Lock Up Your Daughters|0|196104|M0 S2 P7|0
+A Funny Thing Happened on the Way to the Forum|0|196407|S0 M4 A8|0
+A Funny Thing Happened on the Way to the Forum|0|199812|M0 A2 P3 C3 B5|1
+Lilac Time|0|196405|M0 A2 S3|0
+Show Boat|0|196303|S0 M2|0
+Show Boat|0|197606|C0 S14|0
+Show Boat|0|199804|S0 M8|0
+Camelot|0|196402|M0 S8|0
+Camelot|0|198409|S0 P1 M1 A2|0
+Noddy Goes to Toyland|1|199201|P0 M3|0
+Can-Can|0|195510|M0 A5 S8 B10|0
+Caroline|1|197102|M0 C1|0
+No, No, Nanette|0|197206|M0 S8|0
+I Don't Wanna Play House|1|200202|M0 A3|0
+West Side Story|0|196010|M0 S4|0
+West Side Story|0|198305|S0 M4|0
+West Side Story|0|199402|M0 A4 S12 B20|1
+West Side Story|0|201007|S0 M1 P3 B4 A5|0
+West Side Story|0|201903|S0 M1 C7 A8 P27 B28|0
+The Boy Friend|0|195601|S0 M2 B5 A8|0
+The Boy Friend|0|196707|P0 S12 C12 M19|0
+The Pirates of Penzance|0|198601|S0 B5|0
+The Pirates of Penzance|0|200110|B0 C6 D12 H18|4
+The Pirates of Penzance|0|200608|S0 B3 D31|1
+Jonah Jones|1|198510|S0 A9|0
+Hair|0|196906|S0 M23 P40 A41 B43|0
+Hair|0|199107|M0 D14 H15 P16 C17|5
+Hair|0|200206|M0 S10|0
+Irene|0|197405|S0 M4|0
+Pippin|0|197402|M0 S6|0
+Gypsy|0|197505|M0 A4 S5|0
+The Wiz|0|197602|M0 S3|0
+A Chorus Line|0|199312|B0 M1 A4 S6 P9|1
+A Chorus Line|0|201112|A0 M2 S7 P10 B11|0
+Ned Kelly|1|197712|A0 S2|0
+They're Playing Our Song|0|198006|M0 S2 C39 B44|2
+The Best Little Whorehouse in Texas|0|198009|S0 M5|0
+Reedy River|1|200203|C0 D27|0
+Possum Magic - The Musical|1|199007|M0 C12|0
+South Pacific|0|195209|M0 S21 B21 A22|0
+South Pacific|0|199306|A0 B2 P5 M7 S9|0
+South Pacific|0|200308|M0 S11 A21|0
+Brigadoon|0|195106|M0 B5 S6|0
+Grease|0|199109|S0 B8 M20|0
+Grease|0|199804|M0 S1 B2 A2 H3|0
+Grease|0|201308|B0 S2 M5 P10 A12 H13|0
+The Highwayman|1|195011|M0 S4 B7|0
+Call Me Madam|0|195309|M0 S4 B12|0
+Into the Woods|0|199205|M0 S10|0
+Into the Woods|0|200206|H0 S29 A44|0
+Into the Woods|0|201407|M0 B15|0
+Into the Woods|0|202201|M0 S14 P14|0
+Into the Woods|0|202608|A0 B3|0
+Paint Your Wagon|0|195411|M0 S5 A10|0
+Kismet|0|195606|M0 S2|0
+The Pajama Game|0|195702|B0 M0 S4|0
+Jesus Christ Superstar|0|197204|M0 S1|0
+Jesus Christ Superstar|0|198306|C0 S5 P12|2
+Jesus Christ Superstar|0|199208|S0 M0 B0 P2 A29|1
+Salad Days|0|195706|M0 S7|4
+The Music Man|0|196003|M0 S9|0
+The Most Happy Fella|0|196106|M0 S2|0
+The New Rocky Horror Show|0|199602|B0 A2|0
+King of Country|1|198408|C0 S27|0
+See Ya Next Century|1|199301|S0 P1|0
+High Society|0|199211|A0 M1 B3 C4 P10 S14|0
+Ginger: A Musical Diversion|1|199210|M0 H9|10
+Robert and Elizabeth|1|196605|M0 S6|0
+Hot Shoe Shuffle|1|199301|M0 B24 A38|2
+Hot Shoe Shuffle|1|200205|M0 H0 A2 P2 D3 B5 C5 S5|22
+Aspects of Love|0|199211|S0 M5|0
+The Night They Invented Champagne|0|200205|M0 S0 A1|1
+Zip Goes A Million|0|195404|S0 M6|0
+The Student Prince|0|195206|M0 A3|0
+The Student Prince|0|196103|M0 S2|0
+Oh! What a Night|0|200202|S0 M26|0
+Pal Joey|0|198103|P0 A30|0
+Fiddler on the Roof|0|196706|S0 M4 P13|0
+Fiddler on the Roof|0|198404|M0 S2 A13 B19|0
+Fiddler on the Roof|0|199202|S0 M1|0
+Fiddler on the Roof|0|200509|S0 B7 M9|0
+Fiddler on the Roof|0|202607|S0 M3 B3|0
+Mame|0|196805|M0 A5 P6 B7 S9|0
+Canterbury Tales|0|196905|S0 M3 P10|0
+Promises, Promises|0|197008|M0 S2|0
+1776|0|197106|M0 S3|0
+The Lion, the Witch and the Wardrobe|1|200212|M0 A3 C4 S12|0
+Iolanthe|0|200206|S0 M5|0
+The Phantom of the Opera|0|199307|S0 M23 P28 B39|1
+The Phantom of the Opera|0|200707|M0 B7 S10 A22|0
+The Phantom of the Opera|0|202203|S0 M7|0
+The Boy From Oz|1|199802|S0 B11 M15 A23 P25|0
+The Boy From Oz|1|200608|M0 A0 S0 B1 P1|0
+Falsettos|0|199401|S0 M2 C3|0
+Me and My Girl|0|198501|M0 S5|0
+Me and My Girl|0|199312|A0 B2 M6 S22|0
+On the Wallaby|1|198007|A0 B24 S38 P66|0
+Mamma Mia!|0|200207|B0 S2 P15 A17 M32|0
+Mamma Mia!|0|200910|S0 M4 P8 B10|0
+Mamma Mia!|0|201711|C0 B1 S3 P6 M8 A11|0
+Lola Montez|1|195802|M0 B8 S8|0
+Chicago - The Musical|0|198106|S0 M3 A5 P29|1
+Chicago - The Musical|0|199807|M0 S7 B19 A35|0
+Chicago - The Musical|0|200903|B0 S2 M5 P11|0
+Chicago - The Musical|0|201908|S0 B3 M4|0
+Chicago - The Musical|0|202311|P0 B2 M4 S7 A9 C10|0
+Fame - The Musical|0|200003|C0 B1 S3|0
+Fame - The Musical|0|201004|M0 B2 S6|0
+The Sunshine Club|1|199911|B0 S2|3
+Footloose|0|202507|M0 A9 B9 C10 P10|1
+Assassins|0|201709|S0 P9|0
+Leader of the Pack|0|200306|S0 M25|0
+Boy's Own McBeth|1|197907|S0 A6 M11 C13|0
+Fade Out Fade In|0|196502|S0 M4|0
+Crazy for You|0|199611|S0 M12 B16|0
+Your Own Thing|0|196906|M0 S0|0
+The Mikado|0|199606|A0 P1|0
+The Mikado|0|200405|M0 S1 A8|0
+The Queen and I|1|199606|M0 A1|1
+Little Shop of Horrors|0|198411|S0 M3|0
+Corrugation Road|1|199610|M0 C0 P1 A3|0
+Beauty and the Beast|0|199507|M0 S15|0
+Beauty and the Beast|0|201401|M0 S6|0
+Beauty and the Beast|0|202306|S0 B8 M12 A23 P25|0
+We Will Rock You|0|200308|M0 S14|0
+The Bunyip and the Satellite|1|195712|M0 S5|0
+Side by Side by Sondheim|0|197709|C0 M2|0
+Let My People Come|0|197611|M0 S9|0
+Up in One|1|198001|M0 S1|0
+The Lion King|0|200309|S0 M22|0
+The Lion King|0|202604|S0 B7|0
+Winnie the Pooh|0|197112|M0 A18|0
+The Secret Garden|0|199507|B0 S2 M5|0
+Songs from Sideshow Alley|1|198003|A0 S7|4
+The Last Five Years|0|200402|S0 H39|0
+Damn Yankees|0|195802|M0 B3 S4|0
+Funny Girl|0|196603|S0 M5|0
+I'm Getting My Act Together And Taking It On The Road|0|198003|A0 S1|0
+West of the Black Stump|1|196411|C0 A8|1
+The Producers|0|200404|M0 B11 S13|0
+Urinetown, The Musical|0|200404|M0 S18|0
+Dirty Dancing|0|200411|S0 M7 B14|0
+Dirty Dancing|0|201412|S0 M3 B5 P8 A10|0
+The Tintookies|1|195606|A0 M0 P0 S6 B7|0
+Jacques Brel is Alive and Well and Living in Paris|0|197202|S0 M2|0
+I Love You  You're Perfect...Now Change!|0|200502|H0 S0 A28|6
+Grab Me A Gondola|0|195905|S0 A4|1
+Grease The Arena Spectacular|0|200505|S0 M0|0
+H.M.S. Pinafore / Trial By Jury|0|200505|M0 S2|0
+Menopause the Musical|0|200502|M0 S5 B12 P13 A23 C36 D52|23
+Menopause the Musical|0|201904|B0 A1 S1 M1|26
+End of the Rainbow|0|200507|S0 M4|0
+Dusty the Original Pop Diva|1|200601|M0 S2 P5 A6 B7|0
+City Gym the Musical|1|200510|S0 B16|0
+Rent|0|199811|S0 M4|0
+Rent|0|202401|B0 M1 P4 C5 S20|1
+The 25th Annual Putnam County Spelling Bee|0|200601|M0 S17|0
+Metro Street|1|200606|A0 M16|0
+Priscilla, Queen of the Desert|1|200610|S0 M12|0
+Priscilla, Queen of the Desert|1|201805|S0 B4|0
+Hedwig and the Angry Inch|0|200608|S0 M1 B26|0
+Hedwig and the Angry Inch|0|202502|A0 M4 S5|0
+Keating!|1|200601|M0 B7 S28 C29|0
+Miss Saigon|0|200703|M0 B4 S6 A9|0
+Miss Saigon|0|202308|S0 M2|0
+The Adventures of Snugglepot and Cuddlepie and Little Ragged Blossom|1|200701|S0 P1 A2|0
+Spontaneous Broadway|1|200702|M0 S1 P31|0
+My Grandma Lived in Gooligulch|1|200611|M0 C7|17
+My Grandma Lived in Gooligulch|1|201105|M0 B1 S2 D3|27
+Shane Warne: the Musical|1|200706|A0 M9 P21 S23|0
+Respect: A Musical Journey of Women|1|200705|M0 S6|0
+Little Me|0|200706|A0 M2|0
+Wicked|0|200806|M0 S15 B31 A34|0
+Wicked|0|201405|M0 S4 B9|0
+Wicked|0|202308|S0 M7 B13 P16|0
+Sing Your Own Musical|0|200410|M0 A20|0
+Billy Elliot the Musical|0|200711|S0 M13|0
+Billy Elliot the Musical|0|201910|S0 A2 M4|0
+The Man from Mukinupin|1|200903|S0 M3|0
+Jersey Boys|0|200906|M0 S15 B37 A40 P46|0
+Avenue Q|0|200905|M0 S3 C5 P6 A7 B9|0
+Avenue Q|0|201608|M0 P3|0
+The Gruffalo|1|201406|S0 P0 M1 B1 C3|17
+The Gruffalo|1|202604|S0 M0 A0 B2 P3|0
+Time Warp|0|200908|A0 D9|12
+Elbowskin's Too Hard Basket|1|200803|A0 M0|0
+Meat the Musical|1|200803|M0 A0|0
+The Love Racket|0|195005|B0 S1 A5|0
+Mary Poppins|0|201007|M0 S9 B17 P20|0
+Mary Poppins|0|201505|M0 S2|0
+Mary Poppins|0|202205|S0 B5 M8|0
+Motherhood - The Musical|0|201102|M0 P1 D2 B3 S5 C9 A9|32
+The Magic Pudding|1|201005|S0 P16|0
+Love Never Dies|0|201105|M0 S8|0
+Breast Wishes|1|200904|S0 C1 P2|2
+Ordinary Days|0|201201|S0 H15|0
+Pinocchio|1|201207|A0 M2 S21|0
+The Merry Widow|0|199906|A0 M0 S2|0
+Gutenberg! The Musical|0|200902|S0 A4|0
+Stop the World – I Want to Get Off|0|196402|M0 S3|0
+Chitty Chitty Bang Bang|0|201211|S0 M2 A5 P10 B12|0
+Footrot Flats - The Musical|0|198501|A0 S2 C5 B6|26
+Hairspray|0|201009|M0 S9|0
+Hairspray|0|202208|M0 A4 S6|0
+Dancin' Man|1|198707|S0 M2 P27|0
+La Cage aux Folles|0|198503|S0 M6|0
+Once|0|201906|S0 P35|0
+Jolson|0|199912|B0 S6 M31|0
+Rock of Ages|0|201104|M0 B7|0
+Trafford Tanzi|0|198306|S0 M4|0
+Mother, Wife & the Complicated Life|1|201508|A0 M1|0
+Matilda|0|201507|S0 M8 B16 P19 A22|0
+Georgy Girl - The Seekers Musical|1|201512|M0 S4|0
+Aladdin|0|201608|S0 B18 P23 A32|0
+The Book of Mormon|0|201701|M0 S13 B26 A29 P32|0
+The Book of Mormon|0|202507|S0 M7 B12 P15 A17|0
+Instant Marriage|0|196508|M0 S3|0
+The Bodyguard|0|201704|S0 B3 M4|0
+Kinky Boots|0|201610|M0 S6 B10|0
+Alzheimer's the Musical: A Night to Remember|1|200710|M0 A41 S55|25
+Calamity Jane|0|201608|S0 M19 C19|1
+Calamity Jane|0|202503|B0 S7|0
+Beautiful: The Carole King Musical|0|201709|S0 M5 B10|0
+Fangirls|1|201909|B0 S16 A17 C18 M19|1
+Charlie and the Chocolate Factory|0|202109|B0 P2|0
+Come From Away|0|201907|M0 B20 S23|2
+Muriel's Wedding|1|201903|M0 S3 B6|0
+Hamilton|0|202103|S0 M12 B22|0
+Frozen|0|202012|S0 M6 B14 A17 P20|0
+Moulin Rouge! The Musical|0|202111|M0 S6 P15 B18|0
+Jagged Little Pill|0|202112|S0 M1|0
+Madiba the Musical|0|201810|M0 S1 C1 A3|0
+Shrek the Musical|0|201802|S0 M24 B35|0
+Bring It On - The Musical|0|201806|M0 P14 S14|0
+Monty Python's Spamalot|0|202609|M0 S1|0
+American Psycho The Musical|0|201905|S0 C25|0
+SIX the Musical|0|202001|S0 C27 A28 M29 B60|1
+In the Heights|0|202407|S0 M13|1
+Strictly Ballroom the Musical|1|201403|S0 M10 B18|0
+Girl From the North Country|0|202201|S0 A2 M3 C7 B8|0
+An American in Paris|0|202201|B0 A1 P1 M2 S3|0
+9 to 5|0|202202|S0 B3 M5 A8|0
+Friends! The Musical Parody|0|202205|A0 H0|0
+& Juliet|0|202302|M0 S12|0
+The Sapphires|1|202604|B0 C1|0
+The Choir of Man|0|202012|M0 S2|0
+Bloom|1|202307|M0 S20|0
+Almost Anything Goes|0|201004|M0 A1|17
+Bananaland|1|202309|B0 S4|0
+Hadestown|0|202502|S0 M3|0
+Beetlejuice the musical|1|202505|M0 B13|0
+Dear Evan Hansen|0|202410|S0 M2|0
+Kimberly Akimbo: A Musical|0|202507|M0 A0|0
+Here You Come Again|0|202509|S0 M1 C2|1
+Anastasia|0|202512|M0 P3 S4 A8 B9|0
+The Lovers|1|202509|B0 S1|0
+Pretty Woman: The Musical|0|202510|B0 S1 P6 A7 M9|0
+Evil Dead: The Musical|0|202602|S0 M1|0
+Heathers: The Musical|0|202604|M0 A3 C4 S4 P5|1
+A Beautiful Noise|0|202608|M0 S3|0
+Mackenzie|1|202606|S0 M1|0

@@ -1,0 +1,151 @@
+D
+Accommodation and Food Services|545|887|1532|12187|12480|161593|149713
+Administrative and Support Services|508|1081|1842|7962|9222|138273|157841
+Agriculture, Forestry and Fishing|104|124|413|942|2767|12385|19669
+Arts and Recreation Services|176|559|992|3951|4833|52294|47312
+Construction|445|613|3024|4794|22630|32662|116706
+Education and Training|697|4657|4224|24416|17519|332257|160517
+Electricity, Gas, Water and Waste Services|98|333|751|2293|6301|14958|39017
+Financial and Insurance Services|396|2331|4520|31335|39257|145319|114727
+Health Care and Social Assistance|1220|5158|3499|34346|12481|684756|189058
+Information Media and Telecommunications|166|709|1273|4708|7086|27399|35649
+Manufacturing|870|1463|4609|9367|25740|89268|229388
+Mining|277|418|1439|3187|10928|41129|140458
+Other Services|249|821|1001|4397|4092|46515|42197
+Professional, Scientific and Technical Services|975|5256|10198|27646|43369|144335|178067
+Public Administration and Safety|62|112|279|575|1581|14625|36108
+Rental, Hiring and Real Estate Services|115|380|939|2791|4380|13256|21019
+Retail Trade|496|1290|2320|37279|34949|410939|311258
+Transport, Postal and Warehousing|370|694|1800|5400|11608|49319|139731
+Wholesale Trade|470|1242|3263|7523|15944|61112|94376
+E
+Accenture Australia|13|114|223|769|1527|1211|1384
+Adecco Australia|1|1|3|69|62|2450|4608
+Aegis Aged Care Staff|8|0|0|25|5|4334|728
+Affinity Education Group|8|3|3|340|18|5447|201
+Aldi Stores (A Limited Partnership)|16|51|98|838|1508|6993|8465
+Allianz Australia Services|7|17|34|374|308|3074|1716
+Ampol Retail|16|0|0|362|343|2342|3133
+Anglican Community Services|8|12|18|300|124|4132|1072
+APE Cars Mgmt|16|17|82|140|818|1773|5262
+Aruma Services|8|17|16|172|74|3232|2287
+Australia And New Zealand Banking Group|7|38|61|1920|2772|7440|6678
+Australian Leisure and Hospitality Group|0|0|0|9|10|8290|8294
+Australian National University|5|35|37|210|213|2862|2405
+Australian Red Cross Society|8|94|52|457|199|3439|1060
+Baptistcare NSW & ACT|12|26|28|176|67|3952|951
+BHP Waio|11|5|7|216|356|5071|8866
+Bm Alliance Coal Operations|11|2|7|65|102|2339|4060
+Bunnings Group|16|14|19|366|727|24695|23931
+Bupa Aged Care Australia|8|3|3|72|31|6386|1793
+Calvary Administration|8|2|5|59|9|4736|1351
+Catholic Education Western Australia|5|78|94|278|138|9865|2162
+Catholic Healthcare|8|7|5|126|43|4289|1077
+Catholic Schools Parramatta Diocese|5|14|25|189|122|5077|1208
+Cleanaway Operations|6|8|12|232|599|1692|5172
+Coles Supermarkets Australia|16|25|34|5428|6209|46945|46598
+Collins Restaurants Management|0|4|6|250|172|8145|9494
+Commonwealth Bank Of Australia|7|34|54|5190|5949|15369|11450
+Costco Wholesale Australia|16|16|19|203|250|2712|3286
+Crown Melbourne|3|19|28|121|184|2395|3156
+Curtin University|5|37|38|395|449|4082|2449
+David Jones|16|6|11|422|194|4174|1012
+Deakin University|5|27|13|453|324|4872|2907
+Delaware North Hospitality & Entertainment Services|0|0|0|9|59|2746|2527
+DPG Services|8|16|13|271|93|16205|4386
+Endeavour Group|16|26|38|182|219|4708|7349
+Epworth Foundation|8|32|19|163|69|5909|1871
+Estia Investments|8|7|5|175|47|8321|2260
+Fmg Personnel Services|11|27|44|214|647|1838|4484
+G8 Education|8|3|5|490|39|8432|363
+George Weston Foods|10|12|26|120|210|1809|3117
+Goodstart Early Learning|8|25|9|769|29|16677|655
+GPC Asia Pacific|16|4|10|68|209|1764|3861
+Griffith University|5|19|16|139|124|4220|2476
+Guardian Community Early Learning Centres|8|0|0|245|6|7543|448
+Hammondcare|8|36|25|88|23|4020|882
+Hays Specialist Recruitment (Australia)|1|20|23|402|528|4627|5034
+Healius Pathology|8|4|6|25|33|6350|1884
+Healthscope Operations|8|44|45|956|256|12690|3322
+Hireup|8|5|6|82|28|4917|1498
+Hoban Recruitment|1|4|1|10|5|3434|4123
+Hungry Jack's|0|9|27|891|833|11422|11782
+Inghams Enterprises|10|1|4|64|143|2755|3687
+Insurance Australia Group Services|7|39|67|652|769|3708|2247
+Iss Property Services|1|6|12|63|77|2664|2187
+JB Hi-Fi Group|16|10|28|295|484|3928|5873
+JBS Australia|10|2|9|45|147|2094|5442
+Kmart Australia|16|14|14|435|475|27187|14581
+La Trobe University|5|30|21|176|129|3638|1769
+Life Without Barriers|8|18|8|242|73|4545|2668
+Liquorland (Australia)|16|1|3|536|649|2159|3378
+Macquarie Group Services Australia|1|19|43|933|1514|1201|1327
+Macquarie University|5|21|28|246|172|3577|2421
+Mater Misericordiae|8|8|8|119|63|7899|1975
+McDonald's Australia|0|20|25|219|158|10772|11313
+Mecca Brands|16|17|6|137|29|6053|298
+Melbourne Archdiocese Catholic Schools|5|190|149|471|226|14189|3217
+Mercy Aged And Community Care|8|13|16|59|26|4048|921
+Mercy Hospitals Victoria|8|2|4|78|33|4503|875
+Metcash Trading|18|12|23|246|454|2208|4725
+Metro Trains Melbourne|17|23|35|213|645|1999|3942
+Monash University|5|21|30|303|284|8070|5679
+Mss Security|14|4|13|28|63|1282|4922
+Myer|16|11|20|330|188|6924|1967
+National Australia Bank|7|121|231|1717|2414|12834|11804
+Officeworks|18|2|5|147|210|4431|3872
+On The Run|16|3|8|429|348|2067|2596
+Open Door Pub Co.|0|6|10|78|141|2302|2802
+Optus Administration|9|52|145|315|926|1328|2588
+Pilbara Iron Company (Services)|11|14|25|175|361|3972|12264
+Programmed Skilled Workforce|1|5|14|52|45|1977|4266
+Qantas Airways|17|75|126|708|953|4611|6628
+Queensland University Of Technology|5|30|37|788|629|3334|2184
+Ramsay Health Care Australia|8|37|37|484|325|25160|6023
+Ready Workforce (A Division Of Chandler Macleod)|1|0|0|5|5|4550|9385
+Rebel Sport|16|2|3|209|185|2986|2533
+Reece Australia|18|4|14|148|819|1201|3105
+Regis Aged Care|8|5|6|102|51|9279|2495
+Ritchies Stores|16|1|9|127|216|3899|3166
+Royal Melbourne Institute Of Technology|5|55|44|520|470|4711|3788
+Rsl Care Rdns|8|164|79|178|70|15690|3686
+Scope (Aust)|8|27|16|357|173|3374|2182
+Serco Australia|1|18|28|254|336|4179|3435
+St John Of God Health Care Inc|8|18|24|182|125|11767|2672
+St Vincent's Private Hospitals|8|19|7|136|30|4633|1090
+St. Vincent's Hospital (Melbourne)|8|18|12|142|95|5424|1995
+Suncorp Staff|7|16|21|915|705|4833|3152
+Target Australia|16|2|0|166|135|8231|3470
+Team Global Express|17|16|35|115|330|1156|4477
+The Corporation Of The Trustees Of The Roman Catholic Archdiocese Of Brisbane|5|11|8|139|121|10552|2390
+The Reject Shop|16|3|8|335|162|3109|1388
+The Star Entertainment Qld|3|8|17|141|199|2450|2644
+The Trustee for BELGRAVIA LEISURE UNIT TRUST|3|5|17|444|321|3874|2318
+The Trustee For Cotton On Clothing Trust|16|15|12|223|93|8580|1311
+The Trustee For Deloitte Services Trust|13|1|0|2205|2664|3125|2539
+The Trustee For Ernst & Young Services Trust|13|128|141|1611|1736|2394|1998
+The Trustee For KPMG Australian Service Trust|13|443|587|1128|1164|2958|2505
+The Trustee For Spotlight Stores Trading Trust|16|5|7|167|97|4728|1361
+The Trustee For Swissport Australia Unit Trust|17|9|23|36|32|1594|3528
+The Trustee For Sydney Catholic Schools Trust|5|4|6|290|142|9153|2391
+The Trustee For The Pricewaterhousecoopers Services Trust|13|416|481|1261|1103|1562|1425
+The University Of Newcastle|5|32|40|265|244|3752|1968
+The University Of Queensland|5|18|18|1571|1451|6360|4153
+The University Of Wollongong|5|26|15|205|213|2926|1671
+Thiess|11|7|17|78|462|1175|3701
+Uniting (NSW.ACT)|8|38|27|535|167|8797|2146
+UNITINGCARE QUEENSLAND|8|28|20|314|132|12463|3162
+University Of Melbourne|5|16|10|924|527|8058|5386
+University Of New South Wales|5|107|94|397|276|8583|7775
+University Of Sydney|5|71|62|755|819|9789|6702
+University Of Tasmania|5|21|17|254|264|3137|1996
+University Of Western Australia|5|44|38|357|418|3701|2599
+VENTIA AUSTRALIA|13|38|49|355|678|3147|4846
+Virgin Australia Airlines|17|20|31|647|432|2887|3028
+Viva Energy Retail|16|1|2|372|370|2294|2792
+Western Sydney University|5|28|20|245|168|3667|2098
+Westpac Banking Corporation|7|26|42|4638|6754|11258|7233
+Wilson Security|14|5|9|12|56|930|5162
+Woolworths (South Australia)|16|0|0|348|420|5566|4803
+Woolworths Group|16|70|114|6161|7289|81893|69999
+Workpac|1|3|8|12|9|1438|3802

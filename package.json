@@ -1,25 +1,22 @@
 {
-  "name": "portfolio-website",
+  "name": "jessferraro-site",
   "version": "0.1.0",
   "private": true,
   "scripts": {
-    "dev": "next dev --turbopack",
+    "dev": "next dev",
     "build": "next build",
     "start": "next start",
     "lint": "eslint"
   },
   "dependencies": {
-    "next": "15.5.2",
-    "papaparse": "^5.5.3",
-    "plotly.js": "^3.1.0",
-    "plotly.js-dist-min": "^3.1.0",
-    "react": "19.1.0",
-    "react-dom": "19.1.0",
-    "react-plotly.js": "^2.6.0"
+    "d3": "^7.9.2",
+    "next": "16.5.1",
+    "react": "19.3.1",
+    "react-dom": "19.3.1",
+    "topojson-client": "^3.1.0"
   },
   "devDependencies": {
-    "@eslint/eslintrc": "^3",
-    "eslint": "^9",
-    "eslint-config-next": "15.5.2"
+    "eslint": "^10",
+    "eslint-config-next": "16.5.1"
   }
 }
