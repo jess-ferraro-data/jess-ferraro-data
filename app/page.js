@@ -22,12 +22,12 @@ export default function Home() {
         <BroadwayLine height={280} compact />
         <div className="card" style={{ position: 'absolute', left: 0, top: 4, padding: '12px 14px', maxWidth: 260, background: 'var(--panel)' }}>
           <div className="mono muted">Broadway, weekly takings</div>
-          <div style={{ fontSize: 15, marginTop: 4 }}>Nearly four times bigger in 2019 than 1986, after inflation. Hover to read any week.</div>
+          <div style={{ fontSize: 15, marginTop: 4 }}>Nearly four times bigger in 2019 than 1986, after inflation. Then every theatre went dark for 18 months. Hover to read any week.</div>
         </div>
         <div className="mono faint" style={{ display: 'flex', justifyContent: 'space-between', marginTop: 10 }}>
           <span>1985</span>
           <Link href="/stories/what-keeps-a-show-running/" style={{ color: 'var(--faint)' }}>From What keeps a show running? →</Link>
-          <span>March 2020</span>
+          <span>2026</span>
         </div>
       </section>
 
@@ -49,7 +49,7 @@ export default function Home() {
 
       <section style={{ marginTop: 72 }}>
         <h2 className="h2" style={{ marginBottom: 24 }}>More stories and notes</h2>
-        <div className="grid-3">
+        <div className={rest.length % 2 ? "grid-3" : "grid-4"}>
           {rest.map((s) => (
             <Link key={s.slug} href={s.href} className="card card-link">
               <div className="label">{s.label}</div>

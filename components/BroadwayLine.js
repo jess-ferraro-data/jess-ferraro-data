@@ -30,7 +30,7 @@ export default function BroadwayLine({ height = 300, compact = false }) {
   return (
     <div style={{ position: 'relative' }}>
       <svg viewBox={`0 0 ${W} ${H}`} preserveAspectRatio="none" style={{ width: '100%', height: H, display: 'block' }}
-        role="img" aria-label="Line chart of Broadway's combined weekly takings from 1985 to March 2020, adjusted for inflation. Takings rise from about 20 million dollars a week in the late 1980s to about 35 to 45 million by 2019."
+        role="img" aria-label="Line chart of Broadway's combined weekly takings from 1985 to December 2026, adjusted for inflation. Takings rise from about 12 million dollars a week in the late 1980s to about 45 million by 2019, drop to zero during the 2020 to 2021 shutdown, then climb back to around 40 million."
         onMouseMove={onMove} onMouseLeave={() => setHi(null)}>
         {m.y.ticks(4).map((t) => (
           <g key={t} className="grid"><line x1={PAD.l} x2={W - PAD.r} y1={m.y(t)} y2={m.y(t)} />
@@ -44,8 +44,8 @@ export default function BroadwayLine({ height = 300, compact = false }) {
       {hi && (
         <div className="tooltip" style={{ left: `${(m.x(hi.d) / W) * 100}%`, top: 0, transform: `translate(${m.x(hi.d) > W * 0.7 ? 'calc(-100% - 10px)' : '10px'}, 0)` }}>
           <div className="t">{hi.d.toLocaleDateString('en-AU', { month: 'long', year: 'numeric' })}</div>
-          <div>${hi.v.toFixed(1)}m a week across Broadway</div>
-          <div className="faint" style={{ fontSize: 12 }}>13-week average, March 2020 dollars</div>
+          <div>{hi.v > 0 ? `$${hi.v.toFixed(1)}m a week across Broadway` : 'Theatres closed'}</div>
+          <div className="faint" style={{ fontSize: 12 }}>13-week average, October 2026 dollars</div>
         </div>
       )}
     </div>

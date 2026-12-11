@@ -18,9 +18,11 @@ export default function ShowExplorer() {
   const m = useMemo(() => {
     if (!s) return null;
     const pts = s.m.map((d, i) => ({ d: new Date(d + '-15'), g: s.g[i], c: s.c[i], p: s.p[i] }));
+    // break the line where a show went dark for more than two months (e.g. the 2020-21 shutdown)
+    const withGaps = pts.flatMap((p, i) => (i && p.d - pts[i - 1].d > 70 * 864e5 ? [null, p] : [p]));
     const x = scaleTime().domain([pts[0].d, pts.at(-1).d]).range([P.l, W - P.r]);
     const y = scaleLinear().domain([0, Math.max(...pts.map((p) => p.g)) * 1.1]).nice().range([H - P.b, P.t]);
-    return { pts, x, y, ln: line().x((p) => x(p.d)).y((p) => y(p.g)).curve(curveMonotoneX)(pts) };
+    return { pts, x, y, ln: line().defined((p) => p !== null).x((p) => x(p.d)).y((p) => y(p.g)).curve(curveMonotoneX)(withGaps) };
   }, [s]);
   const best = m && m.pts.reduce((a, b) => (b.g > a.g ? b : a));
   const avgCap = m && Math.round(m.pts.reduce((a, b) => a + b.c, 0) / m.pts.length);
@@ -31,7 +33,7 @@ export default function ShowExplorer() {
         <div className="chart-title">Pick a show</div>
         <div style={{ position: 'relative', flex: '0 1 360px' }}>
           <label className="sr-table" htmlFor="show-q">Search Broadway shows</label>
-          <input id="show-q" className="search" placeholder={`Search ${names.length.toLocaleString()} shows…`} value={q} onChange={(e) => setQ(e.target.value)} autoComplete="off" />
+          <input id="show-q" className="search" placeholder={`Search ${names.length.toLocaleString()} runs…`} value={q} onChange={(e) => setQ(e.target.value)} autoComplete="off" />
           {matches.length > 0 && (
             <ul role="listbox" style={{ position: 'absolute', zIndex: 6, top: '100%', left: 0, right: 0, margin: '6px 0 0', padding: 6, listStyle: 'none', background: '#0a1220', border: '1px solid var(--line-2)', borderRadius: 12 }}>
               {matches.map((n) => (
@@ -71,7 +73,7 @@ export default function ShowExplorer() {
               </div>
             )}
           </div>
-          <div className="chart-note">Average weekly gross for each month, in March 2020 US dollars. Average ticket price is in dollars of the day.</div>
+          <div className="chart-note">Average weekly gross for each month, in October 2026 US dollars. Gaps are months the show was dark, including the 2020–21 shutdown. Average ticket price is in dollars of the day.</div>
         </>
       )}
     </div>

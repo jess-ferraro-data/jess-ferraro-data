@@ -79,6 +79,7 @@ h1, h2, h3 { font-family: var(--serif); font-weight: 400; margin: 0; }
 .card-link p { margin: 0; font-size: 15px; line-height: 1.55; color: #b8c2c4; }
 .card-link .more { margin-top: auto; padding-top: 8px; font-size: 14px; color: var(--accent); }
 .grid-3 { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 280px), 1fr)); gap: 20px; }
+.grid-4 { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 380px), 1fr)); gap: 20px; }
 .grid-2 { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 400px), 1fr)); gap: 48px; }
 
 /* chart chrome */

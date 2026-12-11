@@ -35,7 +35,7 @@ export default function CapacityBars() {
           </div>
         )}
       </div>
-      <div className="chart-note">Rows: average share of seats sold in a show’s first eight weeks. Bars: share of those shows that went on to play 52 weeks or more. 1,055 shows that opened and closed between 1986 and March 2020.</div>
+      <div className="chart-note">Rows: average share of seats sold in a show’s first eight weeks. Bars: share of those shows that went on to play 52 weeks or more. 1,434 productions that opened and closed between 1986 and 2026. Revivals count separately.</div>
       <details className="data-table"><summary>Show the numbers</summary>
         <table><thead><tr><th>First 8 weeks</th><th>Shows</th><th>Median run (weeks)</th><th>Ran a year+</th></tr></thead>
           <tbody>{data.bands.map((b) => <tr key={b.band}><td>{b.band}</td><td>{b.n}</td><td>{b.median_weeks}</td><td>{Math.round(b.share_year * 100)}%</td></tr>)}</tbody></table>

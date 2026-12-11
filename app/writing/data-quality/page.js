@@ -32,7 +32,7 @@ export default function DataQuality() {
         <p>Most of the work behind any chart on this site happened before the chart existed. That part rarely gets shown, so here it is: what I check, what I fix, and what I deliberately leave alone, using real examples from the three stories.</p>
 
         <h2>It isn’t deleting everything that looks odd</h2>
-        <p>The Broadway data has 4,572 weeks where a show sold more than 100% of its seats. The first instinct is to treat that as an error and cap it or drop it. It isn’t an error. Standing room, extra performances and house seats released late all push sales past the official seat count.</p>
+        <p>The Broadway data has 5,382 weeks where a show sold more than 100% of its seats. The first instinct is to treat that as an error and cap it or drop it. It isn’t an error. Standing room, extra performances and house seats released late all push sales past the official seat count.</p>
         <p>Dropping those weeks would have quietly removed the most successful weeks of the most successful shows, which is exactly the signal the story is about. <strong>An outlier is a question, not a verdict.</strong></p>
 
         <h2>It is knowing what one row means</h2>
